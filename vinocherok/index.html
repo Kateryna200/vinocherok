@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VINOCherok — The Art of Vintage</title>
+  <meta name="description" content="Exclusive collection of aged wines directly from French and Italian cellars.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">VINOCherok</a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#bestsellers">Catalog</a>
+        <a href="#sommelier">About</a>
+        <a href="#footer">Contacts</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" id="search-btn" aria-label="Search the collection">
+          <span aria-hidden="true">⌕</span>
+        </button>
+        <button class="icon-btn" type="button" id="cart-btn" aria-label="Shopping bag">
+          <span aria-hidden="true">♜</span>
+          <span class="bag-count" id="bag-count" hidden>0</span>
+        </button>
+        <button class="burger" type="button" id="burger-btn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-panel" id="mobile-panel">
+      <a href="#bestsellers">Catalog</a>
+      <a href="#sommelier">About</a>
+      <a href="#footer">Contacts</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <img class="hero-bg" src="img/hero.png" alt="">
+      <div class="container hero-inner">
+        <h1 class="hero-title">The Art of Vintage.</h1>
+        <p class="hero-subtitle">
+          Exclusive collection of aged wines directly from French and Italian cellars.
+        </p>
+        <a class="btn btn-solid" href="#bestsellers">Explore the collection</a>
+        <a class="hero-scroll" href="#marquee" aria-label="Scroll down">
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="features-strip" id="marquee">
+      <div class="container">
+        <div class="features-list">
+          <span>Château Margaux</span>
+          <span class="dot" aria-hidden="true">•</span>
+          <span>Sassicaia</span>
+          <span class="dot extra" aria-hidden="true">•</span>
+          <span class="extra">Vega Sicilia</span>
+          <span class="dot extra" aria-hidden="true">•</span>
+          <span class="extra">Aged 20+ years</span>
+          <span class="dot extra" aria-hidden="true">•</span>
+          <span class="extra">Worldwide shipping</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bestsellers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Collection</span>
+          <h2 class="section-title">Bestsellers</h2>
+        </div>
+
+        <div class="carousel-wrap">
+          <button class="carousel-btn prev" type="button" id="carousel-prev" aria-label="Previous bottles">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M21 12H3m0 0 6 6m-6-6 6-6"/>
+            </svg>
+          </button>
+
+          <div class="carousel" id="carousel">
+            <div class="carousel-viewport" id="carousel-viewport">
+              <div class="carousel-track" id="carousel-track"></div>
+            </div>
+          </div>
+
+          <button class="carousel-btn next" type="button" id="carousel-next" aria-label="Next bottles">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M3 12h18m0 0-6-6m6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sommelier" id="sommelier">
+      <div class="container sommelier-grid">
+        <div class="sommelier-media">
+          <img src="img/sommelier.png" alt="A glass of red wine held in the cellar">
+        </div>
+        <div class="sommelier-copy">
+          <span class="section-tag">Sommelier's pick</span>
+          <h2 class="sommelier-title">Selected by Our<br>Sommelier.</h2>
+          <p class="sommelier-text">
+            Our master sommelier travels the globe to unearth rare vintages that
+            speak of their unique terroir. Each bottle is hand-picked from historic
+            harvests that define perfection in a glass.
+          </p>
+          <a class="btn btn-line" href="#process">Learn about the harvest</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">The process</span>
+          <h2 class="section-title">The Tasting Experience</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-step">
+            <div class="step-index">01</div>
+            <h3>Choose Your Region</h3>
+            <p>Explore historic vineyards across France and Italy.</p>
+          </article>
+          <article class="process-step">
+            <div class="step-index">02</div>
+            <h3>Temperature-Controlled Delivery</h3>
+            <p>Your selection arrives in pristine condition.</p>
+          </article>
+          <article class="process-step">
+            <div class="step-index">03</div>
+            <h3>Enjoy the Perfect Taste</h3>
+            <p>Uncork perfection and experience viticulture mastery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What Connoisseurs Say</h2>
+        </div>
+        <div class="quote-grid">
+          <article class="quote-card">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <blockquote>
+              “A revelation in every bottle. VINOCherok found the vintage I had been searching for years.”
+            </blockquote>
+            <span class="quote-name">Julian Vance</span>
+            <span class="quote-role">Wine Critic, Decanter Magazine</span>
+          </article>
+          <article class="quote-card">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <blockquote>
+              “The temperature-controlled packaging speaks to their obsession with quality. My Bordeaux arrived perfectly.”
+            </blockquote>
+            <span class="quote-name">Eleanor Sterling</span>
+            <span class="quote-role">Private Collector</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <!-- ИСПРАВЛЕНО: ведёт на 404.html -->
+        <a href="404.html" class="brand">VINOCherok</a>
+        <p>Curators of the world's finest aged wines, delivered with unparalleled care.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#bestsellers">Full catalog</a>
+        <a href="#sommelier">Sommelier's picks</a>
+        <a href="#process">Our cellars</a>
+        <a href="#testimonials">Tasting events</a>
+      </nav>
+
+      <form class="footer-form" id="subscribe-form">
+        <label class="visually-hidden" for="email">Email</label>
+        <input id="email" type="email" name="email" placeholder="Enter your email" required>
+        <button class="btn btn-solid" type="submit">Subscribe</button>
+      </form>
+      <p class="subscribe-thanks" id="subscribe-thanks" hidden>
+        Thank you. The next vintage note is on its way.
+      </p>
+    </div>
+    <div class="container footer-copy">
+      <p>© 2026 VINOCherok. Course project.</p>
+    </div>
+  </footer>
+
+  <div class="overlay overlay-search" id="search-overlay" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search the collection">
+      <div class="search-row">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5"></circle>
+          <path d="M16.2 16.2L21 21"></path>
+        </svg>
+        <input type="search" id="search-input" placeholder="Search bottles, regions…" aria-label="Search bottles">
+        <button class="icon-btn" type="button" id="search-close" aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <ul class="search-results" id="search-results"></ul>
+      <p class="search-empty" id="search-empty" hidden>No bottles match that search.</p>
+    </div>
+  </div>
+
+  <div class="overlay overlay-cart" id="cart-overlay" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag">
+      <div class="drawer-head">
+        <h2>Your bag</h2>
+        <button class="icon-btn" type="button" id="cart-close" aria-label="Close bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="cart-empty" id="cart-empty">
+        <p>The bag is empty. The cellar is not.</p>
+        <a class="btn btn-solid" href="#bestsellers" id="cart-empty-link">Explore the collection</a>
+      </div>
+      <div class="cart-items" id="cart-items" hidden></div>
+      <div class="cart-foot" id="cart-foot" hidden>
+        <span>Total</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+    </aside>
+  </div>
+
+  <div class="overlay overlay-bottle" id="bottle-overlay" hidden>
+    <div class="bottle-dialog" role="dialog" aria-modal="true" aria-labelledby="bottle-title">
+      <button class="icon-btn dialog-close" type="button" id="bottle-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div class="bottle-visual">
+        <img id="bottle-image" src="" alt="">
+      </div>
+      <div class="bottle-copy">
+        <span class="section-tag" id="bottle-region"></span>
+        <h2 id="bottle-title"></h2>
+        <p class="card-price" id="bottle-price"></p>
+        <p id="bottle-note"></p>
+        <button class="btn btn-solid" type="button" id="bottle-add">Add to bag</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
