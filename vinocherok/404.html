@@ -77,7 +77,6 @@
       pointer-events: none;
     }
     
-    /* Изменено позиционирование для сближения с текстом */
     .glass-left {
       left: 24%;
       bottom: 22%;
@@ -104,7 +103,6 @@
       50% { transform: rotate(22deg) translateY(-5px); }
     }
     
-    /* Wine liquid slight movement */
     .wine-liquid {
       animation: slosh 3.5s ease-in-out infinite;
       transform-origin: center bottom;
@@ -114,7 +112,6 @@
       50% { transform: skewX(2deg); }
     }
 
-    /* Адаптив для мобилок, чтобы не наезжали на текст */
     @media (max-width: 768px) {
       .glass-left { left: 5%; bottom: 15%; width: 90px; }
       .glass-right { right: 5%; top: 15%; width: 90px; }

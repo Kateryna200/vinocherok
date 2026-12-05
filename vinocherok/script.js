@@ -1,4 +1,3 @@
-/* ===== Data ===== */
 const WINES = [
   {
     id: "margaux",
@@ -28,7 +27,6 @@ const WINES = [
 
 const STORAGE_KEY = "vinocherok-cart";
 
-/* ===== Helpers ===== */
 function formatPrice(price) {
   return new Intl.NumberFormat("en-US", {
     style: "currency",
@@ -58,14 +56,12 @@ function searchWines(query) {
   });
 }
 
-/* ===== State ===== */
 let cart = [];
 let carouselIndex = WINES.length;
 let carouselVisible = 3;
 let carouselBusy = false;
 let activeWineId = null;
 
-/* ===== DOM ===== */
 const header = document.getElementById("header");
 const burgerBtn = document.getElementById("burger-btn");
 const mobilePanel = document.getElementById("mobile-panel");
@@ -91,7 +87,6 @@ const bottleTitle = document.getElementById("bottle-title");
 const bottlePrice = document.getElementById("bottle-price");
 const bottleNote = document.getElementById("bottle-note");
 
-/* ===== Header scroll + menu ===== */
 function onScroll() {
   header.classList.toggle("is-scrolled", window.scrollY > 8);
 }
@@ -118,7 +113,6 @@ mobilePanel.querySelectorAll("a").forEach((link) => {
   });
 });
 
-/* ===== Overlay lock ===== */
 function anyOverlayOpen() {
   return (
     !searchOverlay.hidden ||
@@ -143,7 +137,6 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeAllOverlays();
 });
 
-/* ===== Cart ===== */
 function loadCart() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -342,7 +335,6 @@ searchOverlay.querySelector(".search-panel").addEventListener("click", (e) => {
   e.stopPropagation();
 });
 
-/* ===== Bottle dialog ===== */
 function openBottle(id) {
   const wine = findWine(id);
   if (!wine) return;
@@ -374,7 +366,7 @@ bottleOverlay.querySelector(".bottle-dialog").addEventListener("click", (e) => {
   e.stopPropagation();
 });
 
-/* ===== Carousel ===== */
+/* каруселька */
 function visibleCount(width) {
   if (width >= 980) return 3;
   if (width >= 700) return 2;
@@ -462,7 +454,6 @@ function onResize() {
 document.getElementById("carousel-prev").addEventListener("click", () => shiftCarousel(-1));
 document.getElementById("carousel-next").addEventListener("click", () => shiftCarousel(1));
 
-/* swipe */
 let startX = null;
 const viewport = document.getElementById("carousel-viewport");
 
@@ -483,14 +474,13 @@ if (viewport) {
 
 window.addEventListener("resize", onResize);
 
-/* ===== Subscribe ===== */
+/* Subscribe */
 document.getElementById("subscribe-form").addEventListener("submit", (e) => {
   e.preventDefault();
   e.target.hidden = true;
   document.getElementById("subscribe-thanks").hidden = false;
 });
 
-/* ===== Init ===== */
 loadCart();
 updateBagBadge();
 renderCarouselCards();

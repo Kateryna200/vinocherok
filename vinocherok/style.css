@@ -486,7 +486,7 @@ button {
   padding-inline: 8px;
 }
 
-/* ===== Кнопки карусели ===== */
+/*Кнопки карусели*/
 .carousel-btn {
   position: absolute;
   z-index: 1;
@@ -495,8 +495,6 @@ button {
   height: var(--arrow-size);
   border-radius: 50%;
   border: 1px solid var(--gold);
-  
-  /* ИСПРАВЛЕНИЕ: Глухой фон цвета секции, чтобы не просвечивала полоска карточки */
   background: var(--surface-alt);
   color: var(--gold);
   
@@ -519,7 +517,6 @@ button {
   right: calc(var(--arrow-size) / -2);
 }
 
-/* При наведении обе становятся залитыми золотом с темной стрелкой */
 .carousel-btn.prev:hover,
 .carousel-btn.prev:focus-visible,
 .carousel-btn.next:hover,
@@ -749,7 +746,7 @@ button {
   font: 400 11px/18px var(--sans);
 }
 
-/* ===== Overlays ===== */
+/* Overlays */
 .overlay {
   position: fixed;
   inset: 0;
