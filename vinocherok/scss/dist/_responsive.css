@@ -1,0 +1,284 @@
+@media (max-width: 1180px) {
+  .nav-links {
+    gap: 24px;
+  }
+
+  .footer-grid {
+    flex-direction: column;
+  }
+
+  .footer-form input {
+    width: 240px;
+  }
+}
+@media (min-width: 980px) and (max-width: 1180px) {
+  .wine-card-inner {
+    min-height: 556px;
+  }
+
+  #process .process-grid {
+    min-height: 240px;
+  }
+
+  .quote-card {
+    min-height: 270px;
+  }
+}
+@media (max-width: 1024px) {
+  :root {
+    --page-gutter: clamp(40px, calc(7.8125vw - 20px), 60px);
+  }
+}
+@media (max-width: 980px) {
+  .hero {
+    min-height: 650px;
+  }
+
+  .hero-title {
+    font-size: clamp(54px, 8.33vw, 82px);
+    line-height: 1.125;
+  }
+
+  .features-list {
+    grid-template-columns: 127px 5px 68px 5px 85px 5px 108px;
+  }
+  .features-list span:nth-last-child(-n+2) {
+    display: none;
+  }
+}
+@media (max-width: 900px) {
+  .sommelier-grid {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .sommelier-media {
+    height: clamp(320px, 57.3vw, 440px);
+    margin-inline: calc(-1 * var(--content-inset));
+  }
+
+  .sommelier-copy {
+    padding-block: 64px 72px;
+  }
+
+  .sommelier-title {
+    min-height: 0;
+  }
+
+  .sommelier-title br {
+    display: none;
+  }
+
+  .sommelier-text {
+    min-height: 96px;
+  }
+
+  #process .process-grid {
+    min-height: 270px;
+  }
+
+  .quote-card {
+    min-height: 304px;
+  }
+}
+@media (max-width: 800px) {
+  .process-step {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --page-gutter: clamp(24px, 5.26vw, 40px);
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-actions .icon-btn {
+    width: 40px;
+  }
+
+  .burger {
+    display: flex;
+    align-items: center;
+  }
+
+  .mobile-panel.is-open {
+    display: flex;
+    flex-direction: column;
+    padding: 4px var(--page-gutter) 18px;
+    background: #1a0f0f;
+    border-bottom: 1px solid rgba(201, 169, 110, 0.5);
+  }
+  .mobile-panel.is-open a {
+    padding-block: 14px;
+    border-top: 1px solid rgba(201, 169, 110, 0.5);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .hero {
+    min-height: 700px;
+  }
+
+  .hero-inner {
+    gap: 20px;
+  }
+
+  .hero-title {
+    font-size: clamp(50px, 9vw, 64px);
+    min-height: 120px;
+  }
+
+  .hero-subtitle {
+    max-width: 400px;
+    min-height: 66px;
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .features-list {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .section,
+#bestsellers {
+    padding-block: 72px;
+  }
+
+  .section-header.center .section-title {
+    min-height: 0;
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .carousel-wrap {
+    --arrow-size: 40px;
+  }
+
+  .sommelier-title {
+    font-size: 40px;
+    line-height: 46px;
+  }
+
+  .process-grid {
+    grid-template-columns: minmax(0, 320px);
+    justify-content: center;
+  }
+
+  .process-step {
+    min-height: 210px;
+    padding-inline: 16px;
+  }
+
+  .quote-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-form {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+  .footer-form input,
+.footer-form .btn {
+    width: 100%;
+  }
+
+  .bottle-dialog {
+    grid-template-columns: 1fr;
+  }
+
+  .bottle-visual img {
+    max-height: 300px;
+  }
+
+  .bottle-copy {
+    padding: 28px 22px 32px;
+  }
+}
+@media (max-width: 520px) {
+  .nav-inner .brand {
+    font-size: 22px;
+  }
+
+  .nav-inner {
+    gap: 8px;
+  }
+
+  .features-strip {
+    padding-block: 16px;
+  }
+
+  .features-list {
+    column-gap: 14px;
+  }
+
+  .features-list .extra {
+    display: none;
+  }
+
+  .section-header.center .section-title {
+    min-height: 96px;
+    max-width: 360px;
+    margin-inline: auto;
+  }
+
+  #process .section-header.center .section-title {
+    font-size: 44px;
+  }
+
+  #testimonials .section-header.center .section-title {
+    font-size: clamp(30px, 8.6vw, 40px);
+  }
+
+  .sommelier-title {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .sommelier-title br {
+    display: initial;
+  }
+
+  .sommelier-text {
+    min-height: 118px;
+    font-size: 14px;
+    line-height: 23px;
+  }
+
+  .cart-drawer {
+    padding: 18px 16px 24px;
+  }
+
+  .cart-line {
+    grid-template-columns: 52px 1fr;
+    gap: 12px;
+  }
+  .cart-line img {
+    width: 52px;
+    height: 76px;
+  }
+
+  .qty-row {
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .carousel-track.is-anim {
+    transition: none;
+  }
+}

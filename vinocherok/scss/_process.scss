@@ -1,0 +1,37 @@
+// _process.scss
+@use "variables" as *;
+
+#process {
+  background: $ink-deep;
+
+  .section-header { margin-bottom: 52px; }
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  text-align: center;
+}
+
+.process-step {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 12px;
+  padding: 24px 20px;
+
+  h3 { color: #fff; font: 700 22px/30px $serif; }
+  p  { font-size: 14px; line-height: 22px; }
+}
+
+.step-index {
+  width: 64px;
+  height: 64px;
+  border: 1px solid $gold;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: $gold-strong;
+  font: 600 16px/24px $sans;
+}

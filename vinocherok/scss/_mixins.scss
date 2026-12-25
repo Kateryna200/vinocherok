@@ -1,0 +1,41 @@
+@use "variables" as *;
+// _mixins.scss
+
+@mixin respond($max) {
+  @media (max-width: $max) {
+    @content;
+  }
+}
+
+@mixin respond-between($min, $max) {
+  @media (min-width: $min) and (max-width: $max) {
+    @content;
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// Карточка с золотой рамкой через inset shadow
+@mixin gold-frame {
+  box-shadow: inset 0 0 0 1px $gold;
+}
+
+// Кнопка-иконка 44×44
+@mixin icon-button($size: 44px) {
+  width: $size;
+  height: $size;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 0;
+}

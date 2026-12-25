@@ -1,0 +1,45 @@
+// _testimonials.scss
+@use "variables" as *;
+@use "mixins" as *;
+
+#testimonials {
+  background: $ink;
+
+  .section-header { margin-bottom: 50px; }
+}
+
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.quote-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px;
+  background: $surface-alt;
+  @include gold-frame;
+
+  blockquote {
+    color: #fff;
+    font: italic 400 22px/34px $serif;
+  }
+}
+
+.stars {
+  color: $gold-strong;
+  font: 600 14px/20px $sans;
+  letter-spacing: 3px;
+}
+
+.quote-name {
+  color: $gold;
+  font: 600 14px/20px $sans;
+}
+
+.quote-role {
+  font-size: 12px;
+  line-height: 18px;
+}

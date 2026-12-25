@@ -1,0 +1,27 @@
+// _variables.scss
+
+// Colors
+$ink: #160d0d;
+$ink-deep: #0e0707;
+$surface-alt: #1a0f0f;
+$gold: #c9a96e;
+$gold-strong: #d4af37;
+$gold-line: rgb(201 169 110 / 50%);
+$cream: #f5efe6;
+$muted: #a39890;
+
+// Typography
+$serif: "Playfair Display", Georgia, serif;
+$sans: Inter, "Segoe UI", sans-serif;
+
+// Layout
+$header-h: 80px;
+$page-gutter: clamp(40px, calc(4.81vw + 10.77px), 80px);
+$content-max: 1280px;
+
+// Breakpoints
+$bp-xl: 1180px;
+$bp-lg: 1024px;
+$bp-md: 980px;
+$bp-sm: 760px;
+$bp-xs: 520px;

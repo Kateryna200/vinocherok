@@ -1,0 +1,166 @@
+// _bestsellers.scss
+@use "variables" as *;
+@use "mixins" as *;
+
+.features-strip {
+  background: $surface-alt;
+  padding-block: 21px;
+}
+
+.features-list {
+  display: grid;
+  grid-template-columns: 127px 5px 68px 5px 85px 5px 108px 5px 142px;
+  align-items: center;
+  gap: 8px 28px;
+  font: 600 10px/16px $sans;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  color: $gold;
+
+  span { white-space: nowrap; }
+}
+
+.section { padding-block: 96px; }
+
+#bestsellers {
+  background: $surface-alt;
+  padding-block: 100px;
+}
+
+.section-tag {
+  display: block;
+  margin-bottom: 12px;
+  color: $gold;
+  font: 600 11px/16px $sans;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-title,
+.sommelier-title {
+  color: #fff;
+  font: 700 46px/54px $serif;
+}
+
+.section-header {
+  margin-bottom: 42px;
+
+  &.center {
+    text-align: center;
+
+    .section-title {
+      min-height: 70px;
+      font-size: 44px;
+      line-height: 52px;
+    }
+  }
+}
+
+.carousel-wrap {
+  position: relative;
+  --arrow-size: 52px;
+}
+
+.carousel {
+  --visible: 3;
+  --i: 0;
+  --card-gap: 24px;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+}
+
+.carousel-track {
+  display: flex;
+  gap: var(--card-gap);
+  width: calc(100% + var(--card-gap));
+  transform: translate3d(calc(var(--i) * -100% / var(--visible)), 0, 0);
+
+  &.is-anim {
+    transition: transform 0.48s cubic-bezier(0.22, 0.8, 0.28, 1);
+  }
+}
+
+.wine-card {
+  flex: 0 0 calc(100% / var(--visible) - var(--card-gap));
+  min-width: 0;
+}
+
+.wine-card-inner {
+  height: 100%;
+  min-height: 526px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  background: $ink;
+  @include gold-frame;
+  text-align: center;
+}
+
+.card-image {
+  height: 300px;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+  }
+}
+
+.card-region {
+  color: $gold;
+  font: 600 11px/16px $sans;
+  text-transform: uppercase;
+}
+
+.card-title {
+  color: #fff;
+  font: 700 22px/30px $serif;
+}
+
+.card-price {
+  color: $gold-strong;
+  font: 700 24px/32px $serif;
+}
+
+.btn-bottle {
+  width: 100%;
+  padding-inline: 8px;
+}
+
+.carousel-btn {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  border-radius: 50%;
+  border: 1px solid $gold;
+  background: $surface-alt;
+  color: $gold;
+  display: grid;
+  place-items: center;
+  transform: translateY(-50%);
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  &.prev { left: calc(var(--arrow-size) / -2); }
+  &.next { right: calc(var(--arrow-size) / -2); }
+
+  &.prev:hover,
+  &.prev:focus-visible,
+  &.next:hover,
+  &.next:focus-visible {
+    background: $gold;
+    border-color: $gold;
+    color: $ink-deep;
+  }
+}

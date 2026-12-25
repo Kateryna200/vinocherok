@@ -1,0 +1,35 @@
+// _buttons.scss
+@use "variables" as *;
+
+.btn,
+.btn-bottle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 12px 32px;
+  background: $ink-deep;
+  border: 1px solid $gold;
+  color: #fff;
+  font: 500 14px/20px $sans;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-solid {
+  background: $gold;
+  color: $ink-deep;
+
+  &:hover,
+  &:focus-visible {
+    background: #ddc08a;
+    border-color: #ddc08a;
+  }
+}
+
+.btn-line:hover,
+.btn-bottle:hover,
+.btn-bottle:focus-visible {
+  color: $gold;
+}

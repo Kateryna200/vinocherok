@@ -1,0 +1,51 @@
+// _sommelier.scss
+@use "variables" as *;
+
+.sommelier {
+  container-type: inline-size;
+  background: $ink-deep;
+}
+
+.sommelier-grid {
+  display: grid;
+  --content-inset: max(#{$page-gutter}, calc((100cqw - #{$content-max}) / 2));
+  grid-template-columns: minmax(0, round(nearest, calc(52% + 0.04 * var(--content-inset)), 1px)) minmax(0, 1fr);
+  column-gap: $page-gutter;
+  min-height: 640px;
+}
+
+.sommelier-media {
+  position: relative;
+  margin-left: calc(-1 * var(--content-inset));
+
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+  }
+}
+
+.sommelier-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-block: 80px;
+
+  .btn {
+    width: min(264px, 100%);
+    padding-inline: 12px;
+  }
+}
+
+.sommelier-title { min-height: 120px; }
+
+.sommelier-text {
+  min-height: 150px;
+  margin-block: 24px;
+  font-size: 16px;
+  line-height: 27px;
+}
